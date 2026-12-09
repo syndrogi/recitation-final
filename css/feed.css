@@ -7,8 +7,8 @@
 
 body[data-route="explore"],
 body[data-route="create"] {
-  --f-bg: #0c1014;
-  --f-surface: #0c1014;
+  --f-bg: var(--bg);
+  --f-surface: var(--bg);
   --f-elev: #262626;
   --f-ink: #f5f5f5;
   --f-ink-2: #a8a8a8;
@@ -105,11 +105,11 @@ body[data-route="create"] .site-foot { color: var(--f-ink-2); border-color: var(
   min-width: 0;
   background: var(--surface);
   color: var(--ink);
-  border-radius: 14px;
+  border: 1px solid var(--line-2);
+  border-radius: 8px;
   font-family: var(--sans);
-  color-scheme: light;
+  box-shadow: 0 0 0 1px rgba(212, 255, 58, .05), 0 20px 60px rgba(0, 0, 0, .6);
 }
-.explore__panel :focus-visible { outline-color: var(--ink); }
 
 /* ---------- Stories row ---------- */
 .stories { margin: 0 0 22px; }
@@ -341,3 +341,15 @@ button.ig-act:hover { color: var(--f-ink-2); }
   .choice--caption .choice__text > span:not(.choice__excerpt) { display: block; }
   .pc-badge { display: none; }
 }
+
+/* Real post: click-to-load original embed */
+.embed-gate { position: relative; }
+.embed-gate__ui {
+  position: absolute; inset: auto 0 0 0; padding: 16px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, .85) 35%);
+  color: #fff; font-size: 13px;
+}
+.embed-gate__ui p { margin: 0 0 8px; }
+.embed-gate__fine { font-size: 11px; color: #c8c8c8; }
+.embed-gate__fine a { color: var(--f-blue-ink); }
+.embed-gate .instagram-media { background: #fff; }

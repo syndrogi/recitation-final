@@ -61,6 +61,11 @@ BTF.components.Feed = {
         cap.querySelector(".ig-cap__full").hidden = false;
         return;
       }
+      const loadEmbed = t.closest("[data-load-embed]");
+      if (loadEmbed) {
+        BTF.posts.loadEmbed(loadEmbed.closest(".embed-gate"));
+        return;
+      }
       const res = t.closest("[data-research]");
       const sel = t.closest("[data-select]");
       const reset = t.closest("[data-reset]");

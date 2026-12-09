@@ -6,18 +6,36 @@ window.BTF = window.BTF || {};
 BTF.pages.home = function (main) {
   const S = BTF.data.site;
   const { esc } = BTF.util;
+  /* Generic phrases from sponsored feeds — no brands, no numbers. */
+  const phrases = ["#ad", "paid partnership", "link in bio", "use my code", "gifted", "#morningroutine",
+    "GRWM", "honest review", "PR unboxing", "not sponsored?", "swipe for more", "keep scrolling"];
+  const row = phrases.map((p) => `<span>${esc(p)}</span>`).join("");
   main.innerHTML = `
     <section class="hero">
+      <div class="ticker" aria-hidden="true"><div class="ticker__track">${row}${row}</div></div>
       <p class="eyebrow">${esc(S.group)} · ${esc(S.course)} · ${esc(S.school)}</p>
-      <h1 class="hero__title" tabindex="-1">Behind <br>the Feed</h1>
+      <h1 class="hero__title glitch" tabindex="-1">Behind <br>the Feed</h1>
       <p class="hero__sub">${esc(S.subtitle)}</p>
       <p class="hero__hook">${esc(S.hook)}</p>
       <div class="hero__actions">
         <a class="btn btn--primary btn--lg" href="#/create">Create a post</a>
         <a class="btn btn--line btn--lg" href="#/explore">Explore the research</a>
       </div>
+      <p class="hero__clock"><span class="hero__rec" aria-hidden="true"></span>you’ve been here <span data-clock>00:00</span><span class="hero__q"> — still scrolling?</span></p>
       <p class="hero__fine">About one minute. Nothing is posted outside this website, and nothing is saved after you close the tab.</p>
     </section>`;
+
+  /* Real session time on this page (not a metric about anyone else). */
+  const t0 = BTF._sessionStart || (BTF._sessionStart = Date.now());
+  const clock = main.querySelector("[data-clock]");
+  clearInterval(BTF._clockTimer);
+  const tick = () => {
+    if (!document.body.contains(clock)) return clearInterval(BTF._clockTimer);
+    const s = Math.floor((Date.now() - t0) / 1000);
+    clock.textContent = `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+  };
+  tick();
+  BTF._clockTimer = setInterval(tick, 1000);
 };
 
 BTF.pages.create = function (main) {

@@ -17,6 +17,48 @@ BTF.posts = {
   },
   exists(id) { return this.ids().includes(id); },
 
+  /* Media for a verified real post.
+     type "embed": the ORIGINAL post, loaded from the platform only after a
+                   click (nothing is copied; the visitor's browser then
+                   connects to that platform). src = the post's permalink.
+     type "image" / "video": a file the team has permission to use, in
+                   assets/images/. Falls back to the case card if it breaks. */
+  realMedia(rp, p) {
+    const { esc } = BTF.util;
+    const m = rp.media;
+    if (m.type === "embed") {
+      return `<div class="embed-gate" data-embed-url="${esc(m.src)}">
+        ${BTF.art.caseArt(p)}
+        <div class="embed-gate__ui">
+          <p>Original post on ${esc(rp.platform || "the platform")}</p>
+          <button type="button" class="ig-btn" data-load-embed>Load original post</button>
+          <p class="embed-gate__fine">Loads content from ${esc(rp.platform || "the platform")}, which may set cookies. ${BTF.util.ext(m.src, "Open it there instead")}</p>
+        </div>
+      </div>`;
+    }
+    if (m.type === "video") {
+      return `<video class="art-img" src="${esc(m.src)}" controls playsinline preload="metadata" aria-label="${esc(m.alt)}"></video>`;
+    }
+    return `<img class="art-img" src="${esc(m.src)}" alt="${esc(m.alt)}" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(BTF.art.caseArt(BTF.util.byId(BTF.data.posts,'${esc(p.id)}'))))">`;
+  },
+
+  /* Instagram's official embed script, loaded once, only on request. */
+  loadEmbed(gate) {
+    const url = gate.dataset.embedUrl;
+    gate.innerHTML = `<blockquote class="instagram-media" data-instgrm-permalink="${BTF.util.esc(url)}" data-instgrm-version="14" style="margin:0;width:100%;min-width:0;"><a href="${BTF.util.esc(url)}" target="_blank" rel="noopener noreferrer">View the original post</a></blockquote>`;
+    const run = () => window.instgrm && window.instgrm.Embeds.process();
+    if (window.instgrm) return run();
+    if (!document.getElementById("ig-embed-js")) {
+      const s = document.createElement("script");
+      s.id = "ig-embed-js";
+      s.async = true;
+      s.src = "https://www.instagram.com/embed.js";
+      s.onload = run;
+      s.onerror = () => { gate.insertAdjacentHTML("beforeend", `<p class="embed-gate__fine">The post could not load here. Use the link above.</p>`); };
+      document.body.appendChild(s);
+    }
+  },
+
   view(id, draft) {
     const D = BTF.data.demo;
     if (id === "demo") {
@@ -59,9 +101,7 @@ BTF.posts = {
       sub: verified ? rp.sponsorshipEvidence : "Interview case · not a real post",
       subIsDisclosure: verified,
       badge: verified ? (rp.recreated ? "Recreated for analysis" : "Real post") : "Interview case",
-      media: verified && rp.media
-        ? `<img class="art-img" src="${BTF.util.esc(rp.media.src)}" alt="${BTF.util.esc(rp.media.alt)}" loading="lazy">`
-        : BTF.art.caseArt(p),
+      media: verified && rp.media ? BTF.posts.realMedia(rp, p) : BTF.art.caseArt(p),
       mediaNote: verified ? "" : p.basedOn,
       caption: verified ? rp.caption : p.caption,
       tags: [],

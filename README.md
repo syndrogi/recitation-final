@@ -150,7 +150,11 @@ realPost: {
   originalUrl: "https://…",
   publishedDate: "2026-…",        // only if shown on the original
   accessedDate: "2026-12-…",
-  media: { type: "image", src: "assets/images/case1.jpg", alt: "Describe the image" },
+  // Recommended: show the ORIGINAL post (nothing copied; loads only after a click)
+  media: { type: "embed", src: "https://www.instagram.com/p/XXXX/", alt: "" },
+  // Or, only with permission to use the file:
+  // media: { type: "image", src: "assets/images/case1.jpg", alt: "Describe the image" },
+  // media: { type: "video", src: "assets/images/case1.mp4", alt: "Describe the video" },
   caption: "Exact caption, unedited (or a short excerpt marked with …)",
   sponsorshipEvidence: "Shows a 'Paid partnership with ___' label",
   productTag: null,               // only if the post really tags a product

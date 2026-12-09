@@ -70,7 +70,7 @@ BTF.components.AnalysisPanel = {
       <div class="panel ${fresh ? "is-fresh" : ""}">
         <div class="panel__top">
           <button type="button" class="btn btn--ghost btn--mobile-only panel__back" data-back>↑ Back to the post</button>
-          <p class="panel__for">Now viewing</p>
+          <p class="panel__for">Inspecting post</p>
           <h2 class="panel__title" tabindex="-1">${esc(name)}</h2>
           <div class="seg" role="group" aria-label="Panel view">
             <button type="button" class="seg__btn" data-mode="analysis" aria-pressed="${mode === "analysis"}">Analysis</button>
