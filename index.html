@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Behind the Feed</title>
+  <meta name="description" content="Behind the Feed — an interactive research exhibition on the hidden work of influencer advertising. Group 3, Introduction to Design Studies, Parsons School of Design.">
+  <meta name="color-scheme" content="light">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css?v=4">
+  <link rel="stylesheet" href="css/feed.css?v=4">
+  <link rel="stylesheet" href="css/panel.css?v=4">
+  <link rel="stylesheet" href="css/pages.css?v=4">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <a class="brand" href="#/"><span class="brand__mark" aria-hidden="true"></span>Behind the Feed</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/explore" data-nav="explore">Explore</a>
+      <a href="#/research" data-nav="research">Research</a>
+      <a href="#/interview" data-nav="interview">Interview</a>
+      <a href="#/process" data-nav="process">Process</a>
+      <a href="#/about" data-nav="about">About</a>
+    </nav>
+  </header>
+
+  <!-- Feed-app navigation: only on Explore / Create, desktop widths -->
+  <nav class="rail" aria-label="Feed app">
+    <a class="rail__brand" href="#/"><span class="rail__word">Behind the Feed</span><span class="rail__mono" aria-hidden="true">BF</span></a>
+    <a href="#/explore" data-nav="explore" data-rail="home"><span data-ico="home"></span><span class="rail__t">Feed</span></a>
+    <a href="#/create" data-nav="create" data-rail="create"><span data-ico="plus"></span><span class="rail__t">Create a post</span></a>
+    <a href="#/research" data-nav="research"><span data-ico="search"></span><span class="rail__t">Research</span></a>
+    <a href="#/interview" data-nav="interview"><span data-ico="send"></span><span class="rail__t">Interview</span></a>
+    <a href="#/process" data-nav="process"><span data-ico="list"></span><span class="rail__t">Process</span></a>
+    <a href="#/about" data-nav="about"><span data-ico="info"></span><span class="rail__t">About</span></a>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <noscript><p class="page">This site needs JavaScript to show the feed and analysis.</p></noscript>
+  </main>
+
+  <footer class="site-foot">
+    <p>Behind the Feed · Group 3 · Introduction to Design Studies, Parsons School of Design · Instructor: Claudia Marina</p>
+    <p>A class research project. The demo brand “Lull” is fictional. Nothing here is posted to real social media.</p>
+  </footer>
+
+  <!-- Shared data (edit content here) -->
+  <script src="js/data/site.js?v=4"></script>
+  <script src="js/data/sources.js?v=4"></script>
+  <script src="js/data/interview.js?v=4"></script>
+  <script src="js/data/course.js?v=4"></script>
+  <script src="js/data/posts.js?v=4"></script>
+  <script src="js/data/analyses.js?v=4"></script>
+  <!-- Shared core -->
+  <script src="js/core/util.js?v=4"></script>
+  <script src="js/core/store.js?v=4"></script>
+  <!-- Roy: activity, feed, cards, visuals -->
+  <script src="js/components/icons.js?v=4"></script>
+  <script src="js/components/art.js?v=4"></script>
+  <script src="js/components/PostCard.js?v=4"></script>
+  <script src="js/components/Feed.js?v=4"></script>
+  <script src="js/components/PostBuilder.js?v=4"></script>
+  <!-- Jessica: analysis + research panel -->
+  <script src="js/components/SourceCard.js?v=4"></script>
+  <script src="js/components/ResearchPanel.js?v=4"></script>
+  <script src="js/components/AnalysisPanel.js?v=4"></script>
+  <!-- Pages + router -->
+  <script src="js/pages/home-explore.js?v=4"></script>
+  <script src="js/pages/research.js?v=4"></script>
+  <script src="js/pages/interview.js?v=4"></script>
+  <script src="js/pages/process-about.js?v=4"></script>
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>
