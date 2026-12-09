@@ -28,6 +28,17 @@ BTF.data.demo = {
   },
   brief:
     "A skincare brand has paid you to post about its new serum. Make two quick choices, then publish to the demo feed.",
+  /* Step 1 of the activity: a fictional message from a management agency
+     (MCN), modelled on what Lynn Kim said an MCN sends (Interview Q3).
+     No fee and no revision request — those come up in the analysis. */
+  briefFrom: "Your agency manager",
+  briefLines: [
+    ["Brand", "Lull (fictional skincare brand)"],
+    ["Product", "Daily Water Serum — light gel serum, 30 ml"],
+    ["Post", "1 photo post on your feed"],
+    ["Must include", "“Paid partnership” label and #ad"],
+    ["Key point", "Light texture. Use it before sunscreen."]
+  ],
   images: {
     polished: {
       label: "A polished product photo",

@@ -183,3 +183,10 @@ load, the SVG illustration appears instead. If an image is AI-made, say so on th
 and never use a real influencer's face.
 
 See also: `RESEARCH_NOTES.md`, `CONTENT_GAPS.md`.
+
+## Presenting
+
+1. Open `#/create` and walk through the three screens: **Brief → Select photo → Write caption → Share**.
+2. After Share, the feed opens with your post and its analysis on the right.
+3. Press **↓ / →** for the next post and **↑ / ←** for the previous one. The analysis follows.
+   Order: your post → Case 01 → Case 02 → Case 03.

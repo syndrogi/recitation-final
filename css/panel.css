@@ -146,3 +146,28 @@
   .chose li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .source-card__foot .ext { margin-left: 0; }
 }
+
+/* ---------- Simplified analysis (presentation-friendly) ---------- */
+.explore__panel { background: #000; border: 1px solid var(--line); border-radius: 12px; box-shadow: none; }
+.panel__top { background: #000; border-radius: 12px 12px 0 0; }
+.panel__for { font-family: var(--font); text-transform: none; letter-spacing: 0; font-size: .82rem; font-weight: 600; color: var(--ink-3); }
+.panel__for::before { display: none; }
+.seg { font-family: var(--font); border-radius: 8px; background: var(--elev); border: 0; padding: 3px; }
+.seg__btn { border-radius: 6px; font-weight: 600; font-size: .85rem; }
+.seg__btn[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); }
+.an-claim { font-family: var(--font); font-size: 1.15rem; font-weight: 600; line-height: 1.4; margin: 18px 0 6px; }
+.an-sec__h { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: .95rem; font-weight: 700; margin: 0 0 8px; }
+.an-sec { padding: 16px 0 6px; }
+.an-sec p, .an-list { font-size: .95rem; color: var(--ink-2); }
+.an-list--chose { list-style: none; padding: 0; }
+.an-list--chose li { display: grid; grid-template-columns: 72px 1fr; gap: 10px; }
+.an-list--chose span { color: var(--ink-3); font-size: .85rem; }
+.qref { display: inline-block; font-size: .78rem; font-weight: 600; padding: 0 7px; border-radius: 4px; background: var(--elev); color: var(--ink-2); margin-right: 4px; }
+.qref:hover { color: var(--ink); text-decoration: none; background: #363636; }
+.tiny { font-size: .72rem; color: var(--ink-3); border: 1px dashed var(--line-2); border-radius: 4px; padding: 0 5px; margin-left: 4px; }
+.tiny-li { font-size: .82rem; color: var(--ink-3); }
+.an-takeaway { font-family: var(--font); font-size: 1.1rem; font-weight: 600; color: var(--ink); border-left: 3px solid var(--blue); margin-top: 18px; }
+.an-limits { border-style: solid; border-color: var(--line); }
+.an-limits summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.an-limits ul { margin-top: 8px; }
+.flow__step { font-family: var(--font); }

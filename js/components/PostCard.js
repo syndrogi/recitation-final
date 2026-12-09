@@ -168,14 +168,10 @@ BTF.components.PostCard = function (vm, opts = {}) {
       <span class="pc-badge pc-badge--${vm.kind}">${esc(vm.badge)}</span>
     </header>
     <div class="ig-media">${vm.media}</div>
-    ${vm.mediaNote ? `<p class="ig-medianote">${esc(vm.mediaNote)}</p>` : ""}
     ${actions}
     <div class="ig-body">
-      ${vm.title ? `<p class="ig-title">${esc(vm.title)}</p>` : ""}
-      ${vm.productTag ? `<p class="ig-product">${esc(vm.productTag)}</p>` : ""}
       <p class="ig-cap ${vm.captionEmpty ? "is-empty" : ""}"><strong>${esc(vm.handle)}</strong> ${captionHtml}</p>
       ${vm.tags.length ? `<p class="ig-tags">${vm.tags.map(esc).join(" ")}</p>` : ""}
-      ${lenses}
       ${foot}
     </div>
   </article>`;
