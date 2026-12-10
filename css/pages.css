@@ -114,3 +114,15 @@
   .roles div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .filters__search { max-width: none; }
 }
+
+/* Home: large QR code so the class can scan the site */
+.hero { padding-top: clamp(32px, 8vh, 110px); }
+.hero__qr { margin: 28px 0 0; display: flex; align-items: center; gap: 22px; text-align: left; }
+.hero__qr img { width: clamp(180px, 22vw, 260px); height: auto; background: #fff; padding: 12px; border-radius: 14px; }
+.hero__qr figcaption { display: grid; gap: 6px; max-width: 18em; }
+.hero__qr strong { font-size: 1.25rem; line-height: 1.2; }
+.hero__qr span { font-size: .85rem; color: var(--ink-3); overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .hero__qr { flex-direction: column; text-align: center; gap: 12px; }
+  .hero__qr img { width: 200px; }
+}
