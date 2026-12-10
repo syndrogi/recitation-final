@@ -17,6 +17,11 @@ BTF.pages.home = function (main) {
         <a class="btn btn--lg" href="#/explore">Explore the research</a>
       </div>
       <p class="hero__fine">About one minute. Nothing is posted outside this website, and nothing is saved after you close the tab.</p>
+      <figure class="hero__qr">
+        <img src="assets/images/qr-site.svg" width="240" height="240"
+          alt="QR code that opens this website: syndrogi.github.io/recitation-final">
+        <figcaption><strong>Scan to try it on your phone</strong><span>syndrogi.github.io/recitation-final</span></figcaption>
+      </figure>
     </section>`;
 };
 
