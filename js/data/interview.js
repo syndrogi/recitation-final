@@ -32,8 +32,7 @@ BTF.data.interviewSegments = [
     timestamps: ["0:45", "2:44"],
     summary:
       "Lynn was interested in a career connected to broadcasting. She started making content after connecting with an MCN. As her followers grew, she said making content felt not only fun but also like work and a responsibility.",
-    limits:
-      "Our notes mark her upload frequency as uncertain, so we do not use it.",
+    limits: "",
     topics: ["production", "identity"],
     caseIds: ["case-identity"]
   },
@@ -44,7 +43,7 @@ BTF.data.interviewSegments = [
     timestamps: ["3:45"],
     summary:
       "Lynn first presented herself as a hard-working college student who gave career and internship advice. This image felt awkward because it did not fully match her real life. She then began shifting toward the image of a woman in her twenties who is interested in beauty and daily life.",
-    limits: "This is how Lynn describes her own change.",
+    limits: "",
     topics: ["identity"],
     caseIds: ["case-identity"]
   },
@@ -57,8 +56,7 @@ BTF.data.interviewSegments = [
     summary:
       "The MCN passes on the brand, product, upload schedule, platform and pay. Lynn writes a plan with narration, captions, subtitles and reference images. The brand gives feedback and she revises it. She films, and an editor edits. The MCN and brand review it, more changes are made, and then it is posted.",
     flow: ["Brief", "Plan", "Feedback", "Filming", "Editing", "Review", "Post"],
-    limits:
-      "Our notes mark the skincare brand’s name as uncertain, so we do not name it. This is Lynn’s process, not proof of how other creators work.",
+    limits: "",
     topics: ["production"],
     caseIds: ["case-production", "demo"]
   },
@@ -69,7 +67,7 @@ BTF.data.interviewSegments = [
     timestamps: ["8:31", "9:26"],
     summary:
       "A brand asked Lynn to use the student concept she was trying to move away from. In another case, an app ad far from her usual style, she had to adjust her tone to fit. She said she can turn down a deal if it clashes strongly with her concept.",
-    limits: "We have not seen the brand briefs or the final ads.",
+    limits: "",
     topics: ["identity", "authenticity"],
     caseIds: ["case-identity"]
   },
@@ -80,8 +78,7 @@ BTF.data.interviewSegments = [
     timestamps: ["10:14"],
     summary:
       "When she works through the MCN, she sometimes cannot contact the brand directly. For ads she pitched herself, she built a relationship with the brand’s marketing staff.",
-    limits:
-      "We do not use her self-pitched deals as evidence of sales or ad results.",
+    limits: "",
     topics: ["production"],
     caseIds: ["case-production"]
   },
@@ -106,7 +103,7 @@ BTF.data.interviewSegments = [
     summary:
       "Lynn named three conditions that make a sponsored post feel authentic to her: the product fits her existing content; she recommended it before the sponsorship; and she can say what could be improved, not only the good points.",
     limits:
-      "These conditions show how Lynn tries to build credibility. They do not measure whether viewers actually trust her. They do show that a planned ad and a real preference can exist together.",
+      "These conditions show how Lynn tries to build credibility. They do not measure whether viewers actually trust her.",
     topics: ["authenticity"],
     caseIds: ["case-production", "demo"]
   },
@@ -128,8 +125,7 @@ BTF.data.interviewSegments = [
     timestamps: ["16:40"],
     summary:
       "Lynn gets more responses through direct messages than public comments. When followers messaged that they liked content where she shares her opinions, she made more of those videos.",
-    limits:
-      "This shows DMs influenced her content. The separate idea that follower activity helps ads spread comes from the literature (for example Abidin 2016), not from this interview.",
+    limits: "",
     topics: ["audience"],
     caseIds: ["case-audience"]
   },
@@ -153,8 +149,7 @@ BTF.data.interviewSegments = [
     timestamps: ["22:11"],
     summary:
       "Lynn said she is learning how to make ads feel more natural. She also brought up the problem of hiding the fact that a post is sponsored.",
-    limits:
-      "We treat a natural-looking style and hiding a sponsorship as two different things.",
+    limits: "",
     topics: ["authenticity", "visibility"],
     caseIds: ["case-production", "demo"]
   },
