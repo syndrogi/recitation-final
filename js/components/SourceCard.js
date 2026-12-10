@@ -16,8 +16,7 @@ BTF.components.SourceCard = function (src, { compact = false } = {}) {
     })
     .join(", ");
   return `<article class="source-card ${compact ? "is-compact" : ""}" id="src-${esc(src.id)}">
-    <p class="source-card__meta">${evidence("literature")} <span>${esc(src.kind)}</span>
-      ${src.roysFinalFour && !compact ? `<span class="tagline">Roy’s final four</span>` : ""}</p>
+    <p class="source-card__meta">${evidence("literature")} <span>${esc(src.kind)}</span></p>
     <p class="source-card__cite">${esc(src.citation)}</p>
     <p class="source-card__note">${esc(src.annotation)}</p>
     <p class="source-card__use"><strong>How we use it:</strong> ${esc(src.howWeUseIt)}</p>
