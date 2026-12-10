@@ -142,7 +142,7 @@ BTF.pages.about = function (main) {
         <p>${esc(S.course)}, ${esc(S.school)}. Instructor: ${esc(S.instructor)}.</p>
         <dl class="roles">${T.confirmedRoles.map((r) => `<div><dt>${esc(r.who)}</dt><dd>${esc(r.role)}</dd></div>`).join("")}</dl>
         <p class="small">${esc(T.pendingNote)}</p>
-        <p class="small">Interviewee: Lynn Kim. Interviewed by Jessica. Thank you for sharing your experience with us.</p>
+        <p class="small">Interviewee: Lynn Kim. Interviewed by Jessica Lee. Thank you for sharing your experience with us.</p>
       </section>
 
       <section class="page__section" aria-labelledby="ai-h">
