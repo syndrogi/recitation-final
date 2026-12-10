@@ -44,7 +44,7 @@ BTF.data.courseReadings = [
   {
     id: "marx",
     author: "Karl Marx",
-    title: "The commodity (assigned edition and excerpt being confirmed)",
+    title: "The commodity",
     status: "confirm",
     lens: null
   },
@@ -93,8 +93,6 @@ BTF.data.courseConnections = [
       "A morning-routine caption makes a paid post look like a private moment.",
     interpretation:
       "Our reading: the personal tone is part of what is being sold. This does not make it fake, but it does make it designed.",
-    note:
-      "Being confirmed: we have not yet checked the exact title and excerpt of this reading, so we keep this connection short.",
     pending: true
   },
   {
@@ -119,8 +117,6 @@ BTF.data.courseConnections = [
       "A creator’s daily routine, taste and credibility become part of what a brand pays for.",
     interpretation:
       "Our reading: in influencer advertising, a person’s image and trust can take on commercial value.",
-    note:
-      "Being confirmed: the assigned edition and excerpt. This is only our group’s application of the idea.",
     pending: true
   }
 ];

@@ -62,7 +62,7 @@ BTF.components.CourseCard = function (cc) {
       <div><dt>In this case</dt><dd>${esc(cc.observation)}</dd></div>
       <div><dt>Our reading</dt><dd>${esc(cc.interpretation)}</dd></div>
     </dl>
-    <p class="course-card__note">${esc(cc.note)}</p>
+    ${cc.note ? `<p class="course-card__note">${esc(cc.note)}</p>` : ""}
   </article>`;
 };
 
