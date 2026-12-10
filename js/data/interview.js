@@ -7,8 +7,9 @@
      for publication. Add them as { text, timestamp, approved: true }.
    - The original document uses the name "Haelynn" in places.
      It is the same person. The site always uses "Lynn Kim".
-   - The exact wording of each question lives in the original document
-     (restricted access). `title` is our short topic label.
+   - The exact wording of each question lives in the original document.
+     `title` is our short topic label. Summaries were checked against the
+     document on 2026-12-10 (Q5, Q8, Q10, Q12 corrected).
    ===================================================================== */
 window.BTF = window.BTF || {};
 BTF.data = BTF.data || {};
@@ -77,7 +78,7 @@ BTF.data.interviewSegments = [
     title: "Who talks to the brand",
     timestamps: ["10:14"],
     summary:
-      "When she works through the MCN, she sometimes cannot contact the brand directly. For ads she pitched herself, she built a relationship with the brand’s marketing staff.",
+      "When the MCN is in the middle, she cannot contact the brand directly. For one ad she arranged herself, by sending a cold email, she built a relationship with the brand’s marketing lead.",
     limits: "",
     topics: ["production"],
     caseIds: ["case-production"]
@@ -113,7 +114,7 @@ BTF.data.interviewSegments = [
     title: "Saying no",
     timestamps: ["15:08", "16:07"],
     summary:
-      "Lynn turned down some offers that gave little information and only aimed to go viral. She sometimes tells her MCN in advance which kinds of collaborations she does or does not want, so offers are filtered.",
+      "When she worked with a producer, Lynn turned down some suggested ideas that might go viral but gave viewers no useful information. For ads, she tells her MCN when she signs which kinds of brands she does and does not want, so offers are filtered first. She said that because of this, she has not had to reject an ad herself.",
     limits: "",
     topics: ["identity", "production"],
     caseIds: ["case-identity"]
@@ -136,7 +137,7 @@ BTF.data.interviewSegments = [
     timestamps: ["18:49"],
     timestampNote: "from 18:49",
     summary:
-      "Lynn observed that her less-edited videos were watched more by people who found her through their feed. She adjusted her editing style.",
+      "Lynn observed that people who do not follow her, and find her on their For You page, watched her videos more when there was less editing. She adjusted her editing style.",
     limits:
       "This is her observation. It does not prove how any platform algorithm works.",
     topics: ["visibility", "production"],
@@ -159,7 +160,7 @@ BTF.data.interviewSegments = [
     title: "Short video and PR fatigue",
     timestamps: ["23:28"],
     summary:
-      "Lynn stressed the role of short videos and creators in how people find recommendations and decide what to buy. She also mentioned feeling tired of receiving too many PR packages.",
+      "Lynn stressed the role of short videos and creators in how people find recommendations and decide what to buy. She also said some people are put off when a brand sends PR packages to too many influencers.",
     limits:
       "She gave rough personal estimates (such as a percentage). We do not use them as industry data.",
     topics: ["audience"],

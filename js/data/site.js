@@ -70,33 +70,6 @@ BTF.data.documents = [
     url: "https://docs.google.com/document/d/122qoZjzHQLwI7PDrDbTjYrflI778vaVWIQ29nX__jUw/edit",
     embed: null,
     access: "restricted"
-  },
-  {
-    id: "doc-d",
-    title: "Roy Son — Post-interview reflection",
-    kind: "Google Docs",
-    role: "How the interview changed our question.",
-    url: "https://docs.google.com/document/d/1-CulTHnCgQTsMTpr3c7cgT-_E_nfM0E97Pp2sarlRkY/edit",
-    embed: "https://docs.google.com/document/d/1-CulTHnCgQTsMTpr3c7cgT-_E_nfM0E97Pp2sarlRkY/preview",
-    access: "open"
-  },
-  {
-    id: "doc-e",
-    title: "Roy Son — Design Dictionary entry: Visibility",
-    kind: "Google Docs",
-    role: "A short definition of visibility for this project.",
-    url: "https://docs.google.com/document/d/1269zbrhk7EEJJw5e0QWTiKYGeJZ-6pVf7vRXRl7MGZA/edit",
-    embed: null,
-    access: "restricted"
-  },
-  {
-    id: "doc-f",
-    title: "Class activities and end-of-term reflection",
-    kind: "Google Slides (shared class file)",
-    role: "A class-wide file. Only our group’s own slides relate to this project.",
-    url: "https://docs.google.com/presentation/d/1uOgWb0Fto9a2a6yuXp7km4tBLOX8ZNYf841eszRbi4E/edit",
-    embed: null,
-    access: "restricted"
   }
 ];
 
@@ -140,7 +113,7 @@ BTF.data.processSteps = [
     status: "done",
     text:
       "The interview moved us from “is a planned ad fake?” toward a narrower question: how do creators, brands and followers negotiate what counts as authentic in sponsored short-form videos?",
-    docIds: ["doc-d"]
+    docIds: []
   },
   {
     id: "p6",
@@ -160,7 +133,7 @@ BTF.data.processSteps = [
   },
   {
     id: "p8",
-    label: "Testing",
+    label: "Publishing",
     status: "done",
     text:
       "We published the site to be explored and used.",

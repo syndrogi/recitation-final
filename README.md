@@ -133,7 +133,8 @@ Every claim on the site is one of these kinds, and they are labelled separately:
 - No made-up numbers, page numbers, view counts, scores, "trust" or "authenticity" ratings.
 - Lynn's observations about views are observations, not algorithm facts.
 - `needsCheck: true` on a source = we only describe its topic, not its results.
-- Course readings with `status: "confirm"` show "Being confirmed" on the site.
+- Course readings with `status: "confirm"` are not yet checked (the site no longer labels them;
+  see CONTENT_GAPS.md).
 
 ---
 

@@ -25,8 +25,7 @@ BTF.data.sources = [
       "Introduces “visibility labour”: followers help an ad travel by liking, commenting, reposting and making their own posts. Advertising is no longer done only by the brand or the influencer.",
     howWeUseIt:
       "Our main research source for the idea that followers help circulate ads. This is a claim from the literature, not something our interview measured.",
-    caseIds: ["case-audience"],
-    roysFinalFour: true
+    caseIds: ["case-audience"]
   },
   {
     id: "audrezet-2020",
@@ -101,8 +100,7 @@ BTF.data.sources = [
       "Studies “aspirational labour”: creative work done now in hope of a future reward, where pay and success are uneven and not guaranteed.",
     howWeUseIt:
       "Helps us see the work behind enjoyable-looking content. One difference: Lynn Kim is already paid for sponsored posts, so her case is not the same as the aspirational labour Duffy describes.",
-    caseIds: ["case-production"],
-    roysFinalFour: true
+    caseIds: ["case-production"]
   },
   {
     id: "duffy-hund-2019",
@@ -148,8 +146,7 @@ BTF.data.sources = [
       "Explains how influencers turn their everyday life, appearance, taste and personality into a recognizable personal brand that must be kept up over time.",
     howWeUseIt:
       "Our main source for “identity becomes a personal brand.” Our interview added that a recognizable identity can also become hard to change.",
-    caseIds: ["case-identity", "demo"],
-    roysFinalFour: true
+    caseIds: ["case-identity", "demo"]
   },
   {
     id: "lou-2022",
@@ -179,8 +176,7 @@ BTF.data.sources = [
       "Shows how personal sharing and replying to fans can create a feeling of closeness between public figures and their audiences.",
     howWeUseIt:
       "Helps describe how messages between Lynn and her followers shape her content. Note: this is a study of Twitter, not Instagram.",
-    caseIds: ["case-audience"],
-    roysFinalFour: true
+    caseIds: ["case-audience"]
   },
   {
     id: "mohammadi-2026",
