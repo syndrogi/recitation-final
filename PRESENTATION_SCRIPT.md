@@ -1,104 +1,89 @@
-# Behind the Feed — 7-minute presentation script
+# Behind the Feed — presentation script (7 minutes)
 
-Easy English, short lines. Matches the site as of 2026-12-10.
-Speaker names are blank on purpose: the team decides who says what.
+Easy English, short lines. Matches the live site (Dec 10).
 Lines in *italics* are actions, not words to say.
 
-Before class: open the site, press `Ctrl/Cmd + Shift + R` once, and close other tabs.
-Start on the home page (`#/`).
+| Time | Part | Speaker |
+| --- | --- | --- |
+| 0:00–1:00 | Introduction + volunteer makes a post | Roy |
+| 1:00–3:00 | Post 1 — Case 01 · Identity | ____ |
+| 3:00–5:00 | Post 2 — Case 02 · Production / Authenticity | ____ |
+| 5:00–7:00 | Post 3 — Case 03 · Audience / Visibility | ____ |
+
+Before class: open the home page, press `Cmd + Shift + R` once. The QR code is on the home page.
 
 ---
 
-## 0:00–0:30 · Question (Speaker: ____)
+## 0:00–1:00 · Roy — Introduction and volunteer (about 130 words, plus ~30 s of clicking)
 
-> Hi, we are Group 3. Our project is called **Behind the Feed**.
+*Home page on screen.*
+
+> Hi, we are Group 3. Our project is called Behind the Feed.
 > We asked: how have social media and influencers changed advertising?
-> After our interview, we asked a smaller question:
-> how do creators, brands and followers decide what feels "real" in a sponsored video?
-
-## 0:30–1:30 · Activity (Speaker: ____ + one volunteer)
+> After we interviewed a creator, Lynn Kim, we asked a smaller question:
+> how do creators, brands and followers decide what feels real in a sponsored post?
+>
+> We made a website, because people see these ads while they scroll.
+> So our site looks like a feed. Next to each post, there is an analysis.
+> First you make a post. Then you see what went into it.
+> Then you can read our cases, the interview and our sources.
 
 *Click **Create a post**.*
 
-> We need one volunteer. You are a creator now. A skincare brand paid you.
-> The brand is made up. Nothing goes on real Instagram.
+> Can I get one volunteer? You are a creator now. A skincare brand paid you.
+> The brand is fake. Nothing goes online.
 
-*Volunteer reads the brief → **Start my post** → picks a photo and a filter → **Next** → picks a caption and where #ad goes → **Send to the brand** → answers the brand's note → **Share to the demo feed**.*
+*Volunteer: **Start my post** → photo + filter → **Next** → caption + #ad → **Send to the brand** → answer the brand → **Share to the demo feed**.*
 
-> You made five quick choices. Photo, filter, caption, where the #ad goes, and how to answer the brand.
+> Here is your post. It looks simple. But on the right, you can see five choices behind it.
 
-## 1:30–2:00 · The turn (Speaker: ____)
+*Press **↓** once to go to Case 01 and hand over.*
 
-*The post appears on the left. The analysis opens on the right.*
+---
 
-> Your post looks simple. Here are the choices behind it.
+## 1:00–3:00 · Post 1 — Case 01 · Identity (Speaker: ____)
 
-*Point at "What you chose", then at the seven steps at the bottom (Brief → Plan → … → Post).*
+Screen: Case 01 selected, **Analysis** open.
 
-> In real life, our interviewee said a post like this goes through all these steps.
-> You did a tiny version of them. A real creator does all of them, with more people involved.
+- Lynn first showed herself as a hard-working student. It did not feel like her real life. (Q2)
+- She moved toward beauty and daily life. Later, a brand asked for the old student concept again. (Q4)
+- She can say no to deals that go strongly against her concept. (Q4)
+- Our reading: a personal brand is designed once, then it has to be kept up.
+- Course link: Amy Ogata — design can set ideas about who people should be.
+- Optional: click **Research** to show Khamis et al. 2017 (self-branding).
 
-## 2:00–5:30 · Cases, interview and readings (Speakers: ____ / ____ / ____)
+## 3:00–5:00 · Post 2 — Case 02 · Production / Authenticity (Speaker: ____)
 
-*Press the **↓** key to go to the next case. The analysis follows.*
+*Press **↓**.* Point at the 7 steps: Brief → Plan → Feedback → Filming → Editing → Review → Post.
 
-Our cases come from one interview, with a creator we call **Lynn Kim**.
-They are not real public posts. The site says this on each card.
+- The agency sends a brief. Lynn writes a plan. The brand gives feedback. She films. An editor edits. The brand reviews. Then it is posted. (Q3)
+- A relaxed video can be very planned.
+- Planned does not mean fake. For Lynn, a sponsorship feels real when the product fits her content, she liked it before, and she can say one thing to improve. (Q7)
+- Link back: the volunteer did a tiny version of these steps.
+- Course link: Ukeles — the maintenance work we do not see.
 
-**Case 01 — When a brand wants the old you back** (Identity)
+## 5:00–7:00 · Post 3 — Case 03 · Audience / Visibility, and close (Speaker: ____)
 
-> Lynn first showed herself as a hard-working student.
-> It did not feel like her real life, so she moved toward beauty and daily life.
-> But a brand asked for the old student concept again.
-> Our reading: a personal brand is designed, and then it has to be kept up.
-> Course link: Amy Ogata — design can set ideas about who people should be.
+*Press **↓**.*
 
-**Case 02 — A casual skincare ad, step by step** (Production, Authenticity)
-
-> Lynn described the steps: the agency sends a brief, she writes a plan,
-> the brand gives feedback, she films, an editor edits, the brand reviews, then she posts.
-> A relaxed video can be very planned.
-> But planned does not mean fake. Lynn said a sponsorship feels real to her when
-> the product fits her content, she liked it before, and she can say what could be better.
-> Course link: Ukeles — maintenance work that we do not see.
-
-**Case 03 — Less editing, more opinions** (Audience, Visibility)
-
-> Lynn hears from followers mostly by DM. They liked her opinion videos, so she made more.
-> She also saw that new viewers watched her videos more when there was less editing.
-> That is her observation. It does not prove how the algorithm works.
-> Our reading: showing less design is still a design choice.
-> Course link: Alftberg — things change meaning through the people who use them.
-
-*Optional, if time: click **Research** at the top of the panel to show the sources for one case.*
-
-## 5:30–6:30 · Findings and format (Speaker: ____)
-
-*Open **About**.*
-
-> What did we learn?
-> One: identity is designed, then maintained.
-> Two: a casual post can hide many steps and people.
-> Three: planned and genuine can exist together.
-> Why a website? McLuhan said, "The medium is the message."
-> People see ads while scrolling. So our site starts as a feed, and then asks you to stop and look behind the post.
-
-## 6:30–7:00 · Close (Speaker: ____)
-
-> Design does not end with the image. It also shapes the relationships around it.
-> Our limits: this is one interview, no survey, and no audience data.
-> Thank you.
+- Lynn hears from followers mostly by DM. They liked her opinion videos, so she made more. (Q9)
+- New viewers watched her less-edited videos more, so she changed her editing. That is her observation, not proof of how the algorithm works. (Q10)
+- Our reading: showing less design is still a design choice.
+- Course link: Alftberg — things change meaning through the people who use them.
+- Close (about 30 seconds):
+  > Design does not end with the image. It also shapes the relationships around it.
+  > Our limits: one interview, no survey, and no audience data. Thank you.
 
 ---
 
 ### If something breaks
 
-- Activity stuck → click **Feed** in the left menu (on the first screen there is also **Skip**).
+- Activity stuck → click **Feed** in the left menu (the first screen also has **Skip**).
 - Wrong post on screen → click a circle at the top (Case 01, 02, 03).
-- Site will not load → open the backup: `python3 serve.py` in the repo folder, then http://127.0.0.1:8123
+- Site will not load → run `python3 serve.py` in the repo folder, then open http://127.0.0.1:8123
 
 ### Do not say
 
 - That Lynn's process is how any real influencer post was made.
 - Any number for views, trust or sales.
-- "Lynn said …" with exact words, unless she approved a quote. Say "Lynn told us that …" and summarize.
+- Exact quotes from Lynn. Say "Lynn told us that …" and summarize.
