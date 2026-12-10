@@ -64,7 +64,7 @@ BTF.posts = {
     if (id === "demo") {
       const choice = draft || BTF.store.get().demo || {};
       const img = choice.image ? D.images[choice.image] : null;
-      const cap = choice.caption ? D.captions[choice.caption] : null;
+      const cap = BTF.data.demoCompose(choice);
       return {
         id: "demo",
         kind: "demo",
@@ -75,9 +75,9 @@ BTF.posts = {
         subIsDisclosure: true,
         badge: "Fictional demo",
         media: img
-          ? BTF.art.imageOrSvg(img.art, img.alt)
+          ? `<div class="demo-media ${choice.edit === "bright" ? "is-bright" : ""}">${BTF.art.imageOrSvg(img.art, img.alt)}</div>`
           : `<div class="art art--empty"><p>Step 1: choose an image</p></div>`,
-        mediaNote: img ? "Illustration of a fictional product" : "",
+        mediaNote: img ? "AI-generated image of a fictional product" : "",
         caption: cap ? cap.text : "Step 2: choose a caption.",
         captionEmpty: !cap,
         tags: cap ? cap.tags : [],

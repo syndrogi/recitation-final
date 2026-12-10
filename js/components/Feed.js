@@ -38,7 +38,7 @@ BTF.components.Feed = {
     const invite = s.demo
       ? ""
       : `<aside class="feed-invite">
-          <p><strong>Your post goes here.</strong> Make a sponsored post in two choices, and it becomes the first case we analyze.</p>
+          <p><strong>Your post goes here.</strong> Make a sponsored post in a few quick choices, and it becomes the first case we analyze.</p>
           <a class="ig-btn" href="#/create">Create a post</a>
         </aside>`;
 

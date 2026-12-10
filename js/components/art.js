@@ -9,7 +9,7 @@ window.BTF = window.BTF || {};
 
 BTF.art = (function () {
   let uid = 0;
-  const overrides = { polished: null, casual: null };
+  const overrides = { polished: null, casual: null, hand: null };
 
   function bottle(u, x, y, s, rot) {
     return `
@@ -100,7 +100,7 @@ BTF.art = (function () {
   }
 
   function imageOrSvg(kind, alt) {
-    const svg = kind === "polished" ? polished() : casual();
+    const svg = kind === "polished" ? polished() : casual(); /* "hand" falls back to the casual drawing */
     const o = overrides[kind];
     if (!o) {
       return alt
@@ -112,8 +112,23 @@ BTF.art = (function () {
       onerror="this.onerror=null;this.src='data:image/svg+xml,${fallback}'">`;
   }
 
-  /* Case visual: typographic card so no real person's image is implied. */
+  /* Case visual. With `post.photo` (an AI-generated scene, no faces) the photo
+     shows with the case number and title on top; if it fails to load, the
+     typographic title card below is shown instead. */
   function caseArt(post) {
+    const e = BTF.util.esc;
+    if (post.photo) {
+      return `<div class="case-photo">
+        <img src="${e(post.photo)}" alt="${e(post.photoAlt || "")}" loading="lazy"
+          onerror="this.parentNode.classList.add('is-broken')">
+        <div class="case-photo__cap" aria-hidden="true"><span>${e(post.number)}</span>${e(post.title)}</div>
+        <div class="case-photo__fallback">${caseCard(post)}</div>
+      </div>`;
+    }
+    return caseCard(post);
+  }
+
+  function caseCard(post) {
     const e = BTF.util.esc;
     const kw = post.art.keywords
       .map((k, i) => `<li style="--i:${i}">${e(k)}</li>`)
@@ -127,3 +142,9 @@ BTF.art = (function () {
 
   return { polished, casual, imageOrSvg, caseArt, overrides };
 })();
+
+/* AI-generated photos (Higgsfield) of the fictional Lull serum. No real
+   person; the hand shot shows no face. Missing files fall back to the SVGs. */
+BTF.art.overrides.polished = "assets/images/hf_20261210_174038_8da955ce-4e92-48f2-b65a-67522ea07aa5.jpg";
+BTF.art.overrides.casual = "assets/images/hf_20261210_174041_463887e1-8c6f-463c-8578-a523c4e3dcc1.jpg";
+BTF.art.overrides.hand = "assets/images/hf_20261210_174040_7ff262a9-0eda-4356-99ed-2e084fda6416.jpg";

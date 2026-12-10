@@ -3,7 +3,7 @@
 *Making the hidden work of influencer advertising visible.*
 Group 3 · Introduction to Design Studies · Parsons School of Design · Instructor: Claudia Marina
 
-An interactive research exhibition. Visitors make a quick sponsored post (two choices),
+An interactive research exhibition. Visitors make a quick sponsored post (five small choices),
 see it appear in a feed, and then read an analysis of the choices behind it — followed by
 three research cases, our interview with Lynn Kim, and our sources.
 

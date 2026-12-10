@@ -158,6 +158,36 @@ BTF.data.demoAnalysis = {
         "In our interview, Lynn Kim said she observed that her less-edited videos were watched more by people who found her on their For You page, and she adjusted her editing. That is her observation, not a rule of the algorithm.",
       sourceIds: ["cotter-2019", "duffy-hund-2019"],
       topics: ["visibility", "authenticity"]
+    },
+    hand: {
+      chose: "You chose a photo of the bottle in your hand.",
+      suggests:
+        "A hand puts a real body in the ad without showing a face. It looks like someone already uses the product — the shot is set up to suggest that.",
+      interviewId: "q7",
+      research:
+        "In our interview, Lynn Kim said a sponsorship feels more credible to her when it is a product she was already recommending before she was paid. A hand-held shot borrows the look of that everyday use.",
+      sourceIds: ["khamis-2017", "marwick-boyd-2011"],
+      topics: ["identity", "authenticity"]
+    }
+  },
+  edit: {
+    natural: {
+      chose: "You posted it with no filter.",
+      suggests: "Leaving the photo as it is can make the post feel closer to real life. Choosing not to edit is still a choice.",
+      interviewId: "q10",
+      research:
+        "In our interview, Lynn Kim said she noticed new viewers watched her less-edited videos more, and she changed her editing. That is her observation, not a rule of the algorithm.",
+      sourceIds: ["cotter-2019"],
+      topics: ["visibility", "production"]
+    },
+    bright: {
+      chose: "You brightened and softened the photo.",
+      suggests: "The filter makes the scene look more finished. The design is easier to see.",
+      interviewId: "q10",
+      research:
+        "In our interview, Lynn Kim said she once hired an editor who made very neat videos with many effects, then moved toward simpler editing. How finished a post looks is something creators adjust on purpose.",
+      sourceIds: ["duffy-hund-2019"],
+      topics: ["production", "visibility"]
     }
   },
   caption: {
@@ -180,17 +210,53 @@ BTF.data.demoAnalysis = {
         "In our interview, Lynn Kim described product fit as one way she tries to keep sponsored content credible. She also said she is learning to make ads feel natural — and she separated that from hiding a sponsorship (Q11).",
       sourceIds: ["khamis-2017", "banet-weiser-2012"],
       topics: ["identity", "authenticity"]
+    },
+    honest: {
+      chose: "You wrote an honest review with one downside.",
+      suggests:
+        "Naming a small problem makes the post sound fair. The downside is real, but choosing to include it is also part of the design.",
+      interviewId: "q7",
+      research:
+        "In our interview, Lynn Kim said that talking about the good parts and also one thing to improve is one way she tries to keep a sponsored post credible. She said that part should not be too large.",
+      sourceIds: ["audrezet-2020"],
+      topics: ["authenticity", "audience"]
     }
+  },
+  adPlace: {
+    start: {
+      chose: "You put #ad at the start of the caption.",
+      suggests: "Viewers learn it is an ad before they read the story."
+    },
+    end: {
+      chose: "You put #ad at the end, with the other hashtags.",
+      suggests: "The story comes first. The #ad is still there, but people reach it last."
+    },
+    interviewId: "q11",
+    research:
+      "In our interview, Lynn Kim said she is learning to make ads feel more natural, and she also named the problem of hiding that a post is sponsored. Where a label sits is one small place where those two ideas meet."
+  },
+  feedback: {
+    accept: {
+      chose: "You added the brand’s line to your caption.",
+      suggests: "Part of “your” caption now comes from the brand. Viewers cannot see which words were whose."
+    },
+    keep: {
+      chose: "You kept your own words.",
+      suggests: "You protected your voice. In a real deal the brand might ask again, or the agency might step in."
+    },
+    interviewId: "q3",
+    research:
+      "In our interview, Lynn Kim described sending her plan to the brand, getting feedback, and revising before filming — and another review after editing. She also said she can turn down a deal that clashes strongly with her concept (Q4)."
   },
   disclosure:
     "The “Paid partnership” label stayed on. In this activity you could not remove it — a natural look and a hidden sponsorship are not the same thing.",
   skipped:
-    "You made two choices in under a minute. The activity left out the slow parts on purpose. In the process Lynn Kim described (Q3), a post like this passes through these steps first:",
+    "You made five choices in about a minute. The activity left out the slow parts on purpose. In the process Lynn Kim described (Q3), a post like this passes through these steps first:",
   courseConnectionIds: ["cc-production-ukeles"],
   takeaway: "Design does not end with the image. It also shapes the relationships around it.",
   limitations: [
     "Your choices are a record of this activity only. They tell us nothing about how real followers would react.",
     "Lynn Kim’s experience is one creator’s account. We use it for comparison, not as a rule.",
-    "The brand, product and images are fictional illustrations."
+    "The brand and product are fictional. The photos are AI-generated (Higgsfield) and show no real person."
   ]
 };

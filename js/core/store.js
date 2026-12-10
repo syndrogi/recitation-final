@@ -1,12 +1,12 @@
 /* SHARED STATE — the one place feed and panel agree on.
    selectedPostId : which post the analysis panel shows ("demo" or a case id)
    panelMode      : "analysis" | "research"
-   demo           : the visitor's published post { image, caption, publishedAt }
+   demo           : the visitor's published post { image, edit, caption, adPlace, feedback, publishedAt }
    The demo post lives only in this browser tab (sessionStorage). */
 window.BTF = window.BTF || {};
 
 BTF.store = (function () {
-  const KEY = "btf-demo-post-v1";
+  const KEY = "btf-demo-post-v2";
   const read = () => {
     try { return JSON.parse(sessionStorage.getItem(KEY)); } catch (e) { return null; }
   };
@@ -32,8 +32,8 @@ BTF.store = (function () {
       listeners.forEach((fn) => fn(state));
     },
     subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); },
-    publishDemo(image, caption) {
-      state.demo = { image, caption, publishedAt: new Date().toISOString() };
+    publishDemo(choice) {
+      state.demo = Object.assign({}, choice, { publishedAt: new Date().toISOString() });
       state.selectedPostId = "demo";
       state.panelMode = "analysis";
       state.justPublished = true;
