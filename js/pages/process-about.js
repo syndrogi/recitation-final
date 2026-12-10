@@ -131,7 +131,7 @@ BTF.pages.about = function (main) {
           <li><strong>No audience data.</strong> We did not measure viewer trust, views or sales. Nothing on this site predicts likes or success.</li>
           <li><strong>No algorithm claims.</strong> When Lynn describes what seemed to work on the platform, we report it as her observation.</li>
           <li><strong>Cases are interview-based for now.</strong> The three cases come from the interview. Public example posts will be added only after we check them against the original.</li>
-          <li><strong>Fictional demo.</strong> The brand “Lull,” its serum and its images are made up and drawn as illustrations.</li>
+          <li><strong>Fictional demo.</strong> The brand “Lull” and its serum are made up. The photos are AI-generated.</li>
         </ul>
       </section>
 
@@ -149,7 +149,7 @@ BTF.pages.about = function (main) {
         <ul class="plain-list">
           <li>The code and first-draft text of this website were made with help from an AI coding assistant (Claude), working from our group’s research documents. The team is responsible for checking and revising it.</li>
           <li>The concept image in our project plan slides was AI-made. It was a preview only, and the person shown in it is not Lynn Kim.</li>
-          <li>The demo product images on this site are simple drawn illustrations, not photos and not AI images of real people.</li>
+          <li>The photos in the Create-a-post activity and on the three case posts were generated with Higgsfield (an AI image tool). They show no real person and no faces. They are not photos of Lynn Kim or her work.</li>
         </ul>
       </section>
     </div>`;

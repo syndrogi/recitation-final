@@ -23,9 +23,9 @@ Start on the home page (`#/`).
 > We need one volunteer. You are a creator now. A skincare brand paid you.
 > The brand is made up. Nothing goes on real Instagram.
 
-*Volunteer reads the brief → **Start my post** → picks a photo → **Next** → picks a caption → **Share to the demo feed**.*
+*Volunteer reads the brief → **Start my post** → picks a photo and a filter → **Next** → picks a caption and where #ad goes → **Send to the brand** → answers the brand's note → **Share to the demo feed**.*
 
-> You made two quick choices. That is it.
+> You made five quick choices. Photo, filter, caption, where the #ad goes, and how to answer the brand.
 
 ## 1:30–2:00 · The turn (Speaker: ____)
 
@@ -36,7 +36,7 @@ Start on the home page (`#/`).
 *Point at "What you chose", then at the seven steps at the bottom (Brief → Plan → … → Post).*
 
 > In real life, our interviewee said a post like this goes through all these steps.
-> You skipped them. A real creator does not.
+> You did a tiny version of them. A real creator does all of them, with more people involved.
 
 ## 2:00–5:30 · Cases, interview and readings (Speakers: ____ / ____ / ____)
 

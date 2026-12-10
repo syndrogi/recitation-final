@@ -16,27 +16,39 @@ BTF.analysis = {
   },
 
   demo() {
-    const s = BTF.store.get().demo;
-    if (!s) return null;
+    const saved = BTF.store.get().demo;
+    if (!saved) return null;
+    /* Older saved posts only had image + caption. */
+    const s = Object.assign({ edit: "natural", adPlace: "end", feedback: "keep" }, saved);
     const DA = BTF.data.demoAnalysis;
     const img = DA.image[s.image];
+    const edit = DA.edit[s.edit];
     const cap = DA.caption[s.caption];
+    const ad = DA.adPlace[s.adPlace];
+    const fb = DA.feedback[s.feedback];
     const uniq = (arr) => Array.from(new Set(arr));
-    const combos = {
-      "casual+routine": "Together, your choices make the post look the least like a traditional ad. It is still the result of two decisions.",
-      "polished+direct": "Together, your choices make the post look clearly like an ad. Being open about it is a design choice too.",
-      "polished+routine": "You paired a product-first photo with a personal story. Here the caption does the work of making the ad feel personal.",
-      "casual+direct": "You paired an everyday scene with a plain product caption. Here the photo does the work of making the ad feel personal."
-    };
+    const everyday = s.image !== "polished";
+    const personal = s.caption !== "direct";
+    const combo = everyday && personal
+      ? "Together, your choices make the post look the least like a traditional ad. It is still the result of five decisions."
+      : !everyday && !personal
+        ? "Together, your choices make the post look clearly like an ad. Being open about it is a design choice too."
+        : !everyday
+          ? "You paired a product-first photo with a personal caption. Here the words do the work of making the ad feel personal."
+          : "You paired an everyday photo with a plain product caption. Here the photo does the work of making the ad feel personal.";
     return {
       isDemo: true,
       postId: "demo",
-      topics: uniq(img.topics.concat(cap.topics, ["production"])),
+      topics: uniq(img.topics.concat(edit.topics, cap.topics, ["production"])),
       choice: s,
-      img, cap,
-      combo: combos[`${s.image}+${s.caption}`],
-      interviewSegmentIds: uniq([img.interviewId, cap.interviewId, "q3", s.caption === "direct" ? "q6" : "q11"]),
-      sourceIds: uniq(img.sourceIds.concat(cap.sourceIds)),
+      img, edit, cap, ad, fb,
+      combo,
+      /* One interview line per idea, no repeats. */
+      research: [img, edit, cap, { interviewId: DA.adPlace.interviewId, research: DA.adPlace.research },
+        { interviewId: DA.feedback.interviewId, research: DA.feedback.research }]
+        .filter((x, i, arr) => arr.findIndex((y) => y.research === x.research) === i),
+      interviewSegmentIds: uniq([img.interviewId, edit.interviewId, cap.interviewId, "q3", "q11", s.caption === "direct" ? "q6" : "q4"]),
+      sourceIds: uniq(img.sourceIds.concat(edit.sourceIds, cap.sourceIds)),
       courseConnectionIds: DA.courseConnectionIds,
       takeaway: DA.takeaway,
       limitations: DA.limitations
@@ -135,12 +147,15 @@ BTF.components.AnalysisPanel = {
       <p class="an-claim">${esc(DA.transition)}</p>
       ${this.sec("What you chose", "choice", `<ul class="an-list an-list--chose">
           <li><span>Photo</span>${esc(a.img.chose)}</li>
+          <li><span>Filter</span>${esc(a.edit.chose)}</li>
           <li><span>Caption</span>${esc(a.cap.chose)}</li>
+          <li><span>#ad</span>${esc(a.ad.chose)}</li>
+          <li><span>Brand</span>${esc(a.fb.chose)}</li>
           <li><span>Label</span>“Paid partnership” stayed on — you couldn’t remove it.</li></ul>`)}
-      ${this.sec("What this suggests", "interpretation", `<p>${esc(a.combo)}</p>`)}
+      ${this.sec("What this suggests", "interpretation", `<p>${esc(a.combo)}</p>
+          <ul class="an-list">${[a.img, a.edit, a.cap, a.ad, a.fb].map((x) => `<li>${esc(x.suggests)}</li>`).join("")}</ul>`)}
       ${this.sec("From our interview", "interview", `<ul class="an-list">
-          <li>${esc(a.img.research)} ${this.qRef(a.img.interviewId)}</li>
-          <li>${esc(a.cap.research)} ${this.qRef(a.cap.interviewId)}</li></ul>`)}
+          ${a.research.map((x) => `<li>${esc(x.research)} ${this.qRef(x.interviewId)}</li>`).join("")}</ul>`)}
       ${this.sec("What the activity skipped", "interview", `<p>${esc(DA.skipped)}</p>${BTF.components.ProcessFlow(BTF.util.segment("q3").flow)}<p>${this.qRef("q3")}</p>`)}
       ${this.sec("Course link", "course", this.course(a))}
       ${this.tail(a)}
