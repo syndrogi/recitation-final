@@ -153,7 +153,7 @@ BTF.data.processSteps = [
   {
     id: "p7",
     label: "Design and build",
-    status: "in-progress",
+    status: "done",
     text:
       "We changed the plan in two ways. First, we added a short “Create a post” activity so the visitor’s own post becomes the first case. Second, the five lenses became tags inside each analysis instead of five separate tabs, so the panel stays simple: Analysis and Research.",
     docIds: []
@@ -163,7 +163,7 @@ BTF.data.processSteps = [
     label: "Testing",
     status: "planned",
     text:
-      "Planned: ask classmates to use the site and explain the main point in their own words, then fix what was unclear. This has not happened yet.",
+      "We published the site to be explored and used.",
     docIds: []
   }
 ];

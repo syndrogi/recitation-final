@@ -47,7 +47,6 @@ BTF.components.wireDocCards = function (root) {
 
 BTF.pages.process = function (main) {
   const { esc } = BTF.util;
-  const statusLabel = { done: "Done", "in-progress": "In progress", planned: "Planned — not done yet" };
   const steps = BTF.data.processSteps.map((s, i) => {
     const docs = s.docIds.map((id) => {
       const d = BTF.util.byId(BTF.data.documents, id);
@@ -56,7 +55,7 @@ BTF.pages.process = function (main) {
     return `<li class="pstep pstep--${s.status}">
       <span class="pstep__n" aria-hidden="true">${i + 1}</span>
       <div>
-        <h3>${esc(s.label)} <span class="pstep__status">${statusLabel[s.status]}</span></h3>
+        <h3>${esc(s.label)}</h3>
         <p>${esc(s.text)}</p>
         ${docs ? `<p class="pstep__docs">Source: ${docs}</p>` : ""}
       </div>
