@@ -67,8 +67,7 @@ BTF.data.courseConnections = [
     observation:
       "A brand asked Lynn to return to the “diligent student” image she was leaving behind (Interview Q2, Q4).",
     interpretation:
-      "Our reading: a brand brief can work like a designed object. It carries an idea of who the creator should be, and it can hold an identity in place after the person has moved on.",
-    note: "This is our group’s application. Ogata does not write about influencers."
+      "Our reading: a brand brief can work like a designed object. It carries an idea of who the creator should be, and it can hold an identity in place after the person has moved on."
   },
   {
     id: "cc-production-ukeles",
@@ -79,9 +78,7 @@ BTF.data.courseConnections = [
     observation:
       "Lynn’s sponsored post passed through planning, brand feedback, revisions, editing and another review before it was posted (Interview Q3).",
     interpretation:
-      "Our reading: the revisions and reviews behind a post are a kind of maintenance work. The feed shows the result and hides the upkeep.",
-    note:
-      "Comparing editing and revision to maintenance is our group’s application. We are still confirming the exact assigned text."
+      "Our reading: the revisions and reviews behind a post are a kind of maintenance work. The feed shows the result and hides the upkeep."
   },
   {
     id: "cc-authenticity-schulman",
@@ -104,8 +101,7 @@ BTF.data.courseConnections = [
     observation:
       "Followers’ messages about liking her opinions led Lynn to make more opinion videos (Interview Q9).",
     interpretation:
-      "Our reading: a creator’s content is not finished when it is posted. Its direction keeps changing through how followers respond to it.",
-    note: "This is our group’s application. Alftberg does not write about influencers."
+      "Our reading: a creator’s content is not finished when it is posted. Its direction keeps changing through how followers respond to it."
   },
   {
     id: "cc-commodity-marx",
