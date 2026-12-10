@@ -181,6 +181,14 @@ body[data-route="create"] .site-foot { color: var(--f-ink-2); border-color: var(
   border-radius: 2px; background: var(--f-ring);
 }
 
+/* Story ring → post: the post pops when the feed lands on it */
+.ig-post.is-popped { animation: post-pop .9s cubic-bezier(.2,.8,.3,1); border-radius: 10px; }
+@keyframes post-pop {
+  0%   { transform: scale(.97); box-shadow: 0 0 0 2px rgba(214, 41, 118, .9), 0 12px 36px rgba(150, 47, 191, .35); }
+  35%  { transform: scale(1.015); box-shadow: 0 0 0 2px rgba(214, 41, 118, .7), 0 12px 36px rgba(150, 47, 191, .25); }
+  100% { transform: scale(1); box-shadow: 0 0 0 2px transparent, 0 0 0 transparent; }
+}
+
 .ig-head { display: flex; align-items: center; gap: 10px; padding: 0 0 12px 4px; }
 .ig-who { min-width: 0; flex: 1; }
 .ig-who p { margin: 0; }

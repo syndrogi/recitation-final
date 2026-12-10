@@ -63,7 +63,18 @@ BTF.pages.explore = function (main, arg) {
       }
     });
 
-  const select = (id, { jump = false, mode = null } = {}) => {
+  /* Story ring clicked: scroll the feed to that post and make it pop. */
+  const showPost = (id) => {
+    const card = feedEl.querySelector(`.post-card[data-post-id="${id}"]`);
+    if (!card) return;
+    BTF.util.scrollToEl(card, "start");
+    card.classList.remove("is-popped");
+    void card.offsetWidth; /* restart the animation on repeat clicks */
+    card.classList.add("is-popped");
+    card.addEventListener("animationend", () => card.classList.remove("is-popped"), { once: true });
+  };
+
+  const select = (id, { jump = false, mode = null, toPost = false } = {}) => {
     const changed = id !== store.get().selectedPostId;
     store.set({ selectedPostId: id });
     if (mode) store.set({ panelMode: mode });
@@ -72,6 +83,7 @@ BTF.pages.explore = function (main, arg) {
     BTF.components.Feed.markSelected(feedEl, id);
     renderPanel();
     panelEl.scrollTop = 0;
+    if (toPost) return showPost(id);
     if (jump || isNarrow()) {
       BTF.util.scrollToEl(panelEl);
       const h = panelEl.querySelector(".panel__title");

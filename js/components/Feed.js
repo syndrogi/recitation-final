@@ -70,7 +70,8 @@ BTF.components.Feed = {
       const sel = t.closest("[data-select]");
       const reset = t.closest("[data-reset]");
       if (res) onSelect(res.dataset.research, { mode: "research" });
-      else if (sel) onSelect(sel.dataset.select, { jump: !!sel.closest(".ig-foot, .stories") });
+      else if (sel && sel.closest(".stories")) onSelect(sel.dataset.select, { toPost: true });
+      else if (sel) onSelect(sel.dataset.select, { jump: !!sel.closest(".ig-foot") });
       else if (reset) {
         BTF.store.resetDemo();
         location.hash = "#/create";
