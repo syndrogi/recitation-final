@@ -40,12 +40,16 @@ below are still unconfirmed internally — check them before citing exact titles
 
 ## Documents not read
 
+Note (2026-12-10): Roy's individual assignments (D reflection, E Design Dictionary) and the
+class-wide file F were removed from the site's "Original documents" — this is a group project.
+The site now links only A, B and C.
+
 - [ ] **E — Design Dictionary: Visibility.** Restricted. Not used. If its definition of
   visibility should appear on the site, paste it in or share the doc.
 - [ ] **F — Class activities / end-of-term reflection.** Restricted, and contains other students'
   work. Only our group's own slides should be used. Not used.
 - [ ] Before presenting, re-check which Google files open without sign-in (Process page labels
-  A, B, D as "Viewable with the link" and C, E, F as "Access may be required").
+  A, B as "Viewable with the link" and C as "Access may be required").
 
 ## Team and roles
 
