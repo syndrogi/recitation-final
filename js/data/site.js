@@ -161,7 +161,7 @@ BTF.data.processSteps = [
   {
     id: "p8",
     label: "Testing",
-    status: "planned",
+    status: "done",
     text:
       "We published the site to be explored and used.",
     docIds: []

@@ -67,7 +67,7 @@ BTF.pages.process = function (main) {
       <header class="page__head">
         <p class="eyebrow">Process</p>
         <h1 tabindex="-1">How we got here</h1>
-        <p class="lede">From a broad question to one interview, and from a slide deck to this website. We only list steps that happened — planned steps are marked.</p>
+        <p class="lede">From a broad question to one interview, and from a slide deck to this website.</p>
       </header>
       <ol class="psteps">${steps}</ol>
       <section class="page__section" aria-labelledby="docs-h">
