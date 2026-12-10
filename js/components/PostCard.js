@@ -112,6 +112,10 @@ BTF.posts = {
   }
 };
 
+/* Likes and saves: kept in memory for this visit only (not stored). */
+BTF.reactions = BTF.reactions || { liked: new Set(), saved: new Set() };
+const BIG_HEART = '<svg viewBox="0 0 24 24" width="96" height="96" focusable="false"><path d="M12 20.3 4.4 12.8a4.7 4.7 0 0 1 6.7-6.6l.9.9.9-.9a4.7 4.7 0 0 1 6.7 6.6z" fill="#fff"/></svg>';
+
 BTF.components.PostCard = function (vm, opts = {}) {
   const { esc, topicChip, ext } = BTF.util;
   const I = BTF.icon;
@@ -119,6 +123,8 @@ BTF.components.PostCard = function (vm, opts = {}) {
   const preview = !!opts.preview;
   const titleId = `post-${vm.id}${preview ? "-preview" : ""}-title`;
   const LIMIT = 96;
+  const liked = BTF.reactions.liked.has(vm.id);
+  const saved = BTF.reactions.saved.has(vm.id);
 
   /* Caption: short version + working "more" button, like a feed. */
   const full = esc(vm.caption);
@@ -140,11 +146,11 @@ BTF.components.PostCard = function (vm, opts = {}) {
         <span class="ig-act ig-act--still ig-act--end">${I("bookmark")}</span>
       </div>`
     : `<div class="ig-actions">
-        <span class="ig-act ig-act--still" aria-hidden="true">${I("heart")}</span>
+        <button type="button" class="ig-act ig-like ${liked ? "is-on" : ""}" data-like aria-pressed="${liked}" aria-label="Like" title="Like">${I("heart")}</button>
         <button type="button" class="ig-act" data-select="${esc(vm.id)}" aria-label="Analysis of this post" title="Analysis">${I("comment")}</button>
         <span class="ig-act ig-act--still" aria-hidden="true">${I("repost")}</span>
         <button type="button" class="ig-act" data-research="${esc(vm.id)}" aria-label="Research behind this post" title="Research">${I("send")}</button>
-        <span class="ig-act ig-act--still ig-act--end" aria-hidden="true">${I("bookmark")}</span>
+        <button type="button" class="ig-act ig-act--end ig-save ${saved ? "is-on" : ""}" data-save aria-pressed="${saved}" aria-label="Save" title="Save">${I("bookmark")}</button>
       </div>`;
 
   const foot = preview
@@ -167,7 +173,7 @@ BTF.components.PostCard = function (vm, opts = {}) {
       </div>
       <span class="pc-badge pc-badge--${vm.kind}">${esc(vm.badge)}</span>
     </header>
-    <div class="ig-media">${vm.media}</div>
+    <div class="ig-media">${vm.media}${preview ? "" : `<span class="ig-bigheart" aria-hidden="true">${BIG_HEART}</span>`}</div>
     ${actions}
     <div class="ig-body">
       <p class="ig-cap ${vm.captionEmpty ? "is-empty" : ""}"><strong>${esc(vm.handle)}</strong> ${captionHtml}</p>

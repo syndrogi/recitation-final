@@ -52,6 +52,16 @@ BTF.components.Feed = {
         : "You’re all caught up."}</p>
     `;
 
+    /* Double-click the picture to like, as on a phone feed. */
+    el.addEventListener("dblclick", (ev) => {
+      const media = ev.target.closest(".ig-media");
+      const card = media && media.closest(".post-card:not(.is-preview)");
+      if (!card || ev.target.closest("a, button")) return;
+      ev.preventDefault();
+      window.getSelection && window.getSelection().removeAllRanges();
+      this.setLike(card, true);
+    });
+
     el.addEventListener("click", (ev) => {
       const t = ev.target;
       const more = t.closest("[data-more]");
@@ -59,6 +69,22 @@ BTF.components.Feed = {
         const cap = more.closest(".ig-cap");
         cap.querySelector(".ig-cap__short").hidden = true;
         cap.querySelector(".ig-cap__full").hidden = false;
+        return;
+      }
+      const like = t.closest("[data-like]");
+      if (like) {
+        const card = like.closest(".post-card");
+        this.setLike(card, !like.classList.contains("is-on"));
+        return;
+      }
+      const save = t.closest("[data-save]");
+      if (save) {
+        const on = !save.classList.contains("is-on");
+        const id = save.closest(".post-card").dataset.postId;
+        BTF.reactions.saved[on ? "add" : "delete"](id);
+        save.classList.toggle("is-on", on);
+        save.setAttribute("aria-pressed", String(on));
+        this.pop(save);
         return;
       }
       const loadEmbed = t.closest("[data-load-embed]");
@@ -81,6 +107,24 @@ BTF.components.Feed = {
         if (card && !t.closest("a, button")) onSelect(card.dataset.postId);
       }
     });
+  },
+
+  /* Like a post: red heart in the action row; when liking, a big heart
+     pops in the middle of the picture. */
+  setLike(card, on) {
+    const btn = card.querySelector("[data-like]");
+    BTF.reactions.liked[on ? "add" : "delete"](card.dataset.postId);
+    btn.classList.toggle("is-on", on);
+    btn.setAttribute("aria-pressed", String(on));
+    this.pop(btn);
+    if (on) this.pop(card.querySelector(".ig-bigheart"));
+  },
+
+  pop(node) {
+    if (!node) return;
+    node.classList.remove("is-pop");
+    void node.offsetWidth; /* restart the animation */
+    node.classList.add("is-pop");
   },
 
   markSelected(el, id) {

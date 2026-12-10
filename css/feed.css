@@ -204,6 +204,7 @@ body[data-route="create"] .site-foot { color: var(--f-ink-2); border-color: var(
 .pc-badge--demo { background: rgba(214, 41, 118, .18); color: #ffb3d2; }
 
 .ig-media {
+  position: relative;
   border: 1px solid var(--f-line); border-radius: 4px; overflow: hidden; background: #000;
 }
 .ig-media .art, .ig-media .art-img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
@@ -221,6 +222,28 @@ button.ig-act { cursor: pointer; }
 button.ig-act:hover { color: var(--f-ink-2); }
 .ig-act--still { opacity: .9; }
 .ig-act--end { margin-left: auto; margin-right: -8px; }
+
+/* Like / save */
+.ig-like.is-on, .ig-like.is-on:hover { color: #ff3040; }
+.ig-like.is-on .ico, .ig-save.is-on .ico { fill: currentColor; }
+.ig-save.is-on, .ig-save.is-on:hover { color: var(--f-ink); }
+.ig-act.is-pop .ico { animation: act-pop .45s cubic-bezier(.17,.89,.32,1.49); }
+@keyframes act-pop { 0% { transform: scale(1); } 30% { transform: scale(.75); } 65% { transform: scale(1.22); } 100% { transform: scale(1); } }
+
+.ig-bigheart {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  pointer-events: none; opacity: 0;
+}
+.ig-bigheart svg { width: 26%; height: auto; max-width: 110px; filter: drop-shadow(0 4px 18px rgba(0,0,0,.35)); }
+.ig-bigheart.is-pop { animation: bigheart 1s ease-out forwards; }
+@keyframes bigheart {
+  0%   { opacity: 0; transform: scale(.2); }
+  15%  { opacity: 1; transform: scale(1.2); }
+  28%  { transform: scale(.92); }
+  40%  { transform: scale(1); }
+  75%  { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(.85) translateY(-6%); }
+}
 
 .ig-body > p { margin: 0 0 6px; }
 .ig-title { font-weight: 600; }
