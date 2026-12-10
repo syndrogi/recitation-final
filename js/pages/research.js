@@ -21,7 +21,7 @@ BTF.pages.research = function (main, arg, query) {
       <p><strong>${esc(r.author)}</strong>, ${esc(r.title)}</p>
       <p class="reading__meta">
         ${r.lens ? BTF.util.topicChip(r.lens) : `<span class="lens lens--none">${r.id === "mcluhan" ? "Format" : "Group application"}</span>`}
-        ${r.status === "confirm" ? BTF.util.evidence("pending") : `<span class="ev ev--course">Listed in our group research</span>`}
+        <span class="ev ev--course">Listed in our group research</span>
       </p>
     </li>`).join("");
 
@@ -47,7 +47,6 @@ BTF.pages.research = function (main, arg, query) {
         <h2 id="course-h">Course readings</h2>
         <p>These are readings from Introduction to Design Studies. We keep them apart from the project sources above. Each connection is our group’s application, not the author’s claim about influencers.</p>
         <ul class="readings">${readings}</ul>
-        <p class="small">${esc(BTF.data.visibilityCourseNote)}</p>
         <div class="course-grid">
           ${BTF.data.courseConnections.map((c) => BTF.components.CourseCard(c)).join("")}
         </div>

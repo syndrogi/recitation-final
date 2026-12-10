@@ -99,12 +99,9 @@ BTF.components.AnalysisPanel = {
     const lines = a.courseConnectionIds.map((id) => {
       const c = BTF.util.course(id);
       const r = BTF.util.reading(c.readingId);
-      const pending = c.pending || r.status === "confirm";
-      return `<li><strong>${esc(r.author)}</strong>${r.status === "confirm" && /confirmed/.test(r.title) ? "" : `, <em>${esc(r.title)}</em>`} — ${esc(c.interpretation.replace(/^Our reading: /, ""))}
-        ${pending ? `<span class="tiny">Being confirmed</span>` : ""}</li>`;
+      return `<li><strong>${esc(r.author)}</strong>${/confirmed/.test(r.title) ? "" : `, <em>${esc(r.title)}</em>`} — ${esc(c.interpretation.replace(/^Our reading: /, ""))}</li>`;
     }).join("");
-    const vis = a.visibilityNote ? `<li class="tiny-li">${esc(BTF.data.visibilityCourseNote)}</li>` : "";
-    return `<ul class="an-list">${lines}${vis}</ul>`;
+    return `<ul class="an-list">${lines}</ul>`;
   },
 
   tail(a) {

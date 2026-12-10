@@ -49,7 +49,6 @@ BTF.components.ResearchPanel = function (a) {
       <section class="rp__group" aria-labelledby="rp-course">
         <h3 id="rp-course">Course readings <span class="count">${a.courseConnectionIds.length}</span></h3>
         ${course}
-        ${a.visibilityNote ? `<p class="an-note">${esc(BTF.data.visibilityCourseNote)}</p>` : ""}
       </section>
 
       <section class="rp__group" aria-labelledby="rp-orig">

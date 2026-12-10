@@ -54,8 +54,8 @@ BTF.components.InterviewExcerpt = function (seg, { note = "", compact = false } 
 BTF.components.CourseCard = function (cc) {
   const { esc, evidence } = BTF.util;
   const r = BTF.util.reading(cc.readingId);
-  return `<article class="course-card ${cc.pending ? "is-pending" : ""}">
-    <p class="course-card__meta">${evidence("course")} ${cc.pending || r.status === "confirm" ? evidence("pending") : ""}</p>
+  return `<article class="course-card">
+    <p class="course-card__meta">${evidence("course")}</p>
     <p class="course-card__reading"><strong>${esc(r.author)}</strong>, ${esc(r.title)}</p>
     <dl class="course-card__chain">
       <div><dt>Course idea</dt><dd>${esc(cc.idea)}</dd></div>

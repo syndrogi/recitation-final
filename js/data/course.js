@@ -37,7 +37,7 @@ BTF.data.courseReadings = [
   {
     id: "schulman",
     author: "Michael Schulman",
-    title: "Course reading on counterculture and commerce (exact title being confirmed)",
+    title: "Course reading on counterculture and commerce",
     status: "confirm",
     lens: "authenticity"
   },
@@ -125,7 +125,3 @@ BTF.data.courseConnections = [
   }
 ];
 
-/* Visibility has no confirmed course reading yet. We say so openly
-   instead of attaching an unrelated reading. */
-BTF.data.visibilityCourseNote =
-  "We have not yet found a course reading that fits Visibility closely, so we connect this lens to our project research (Cotter 2019; Abidin 2016) instead.";

@@ -112,7 +112,6 @@ BTF.data.analyses = [
       q12: "She stressed short videos and creators in how people decide what to buy, and mentioned fatigue with too many PR packages."
     },
     courseConnectionIds: ["cc-audience-alftberg"],
-    visibilityNote: true,
     sourceIds: ["abidin-2016", "cotter-2019", "marwick-boyd-2011", "lou-2022", "gross-2022"],
     takeaway:
       "Part of the design is deciding how much design to show.",
