@@ -21,7 +21,6 @@ BTF.components.SourceCard = function (src, { compact = false } = {}) {
     <p class="source-card__cite">${esc(src.citation)}</p>
     <p class="source-card__note">${esc(src.annotation)}</p>
     <p class="source-card__use"><strong>How we use it:</strong> ${esc(src.howWeUseIt)}</p>
-    ${src.needsCheck ? `<p class="source-card__check">We only summarize this source’s topic. Its detailed results are not reported here.</p>` : ""}
     <p class="source-card__foot">
       ${src.topics.map((t) => topicChip(t)).join("") || `<span class="lens lens--none">Background</span>`}
       ${!compact && cases ? `<span class="source-card__cases">Used in ${cases}</span>` : ""}
