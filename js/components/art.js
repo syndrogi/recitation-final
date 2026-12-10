@@ -145,6 +145,6 @@ BTF.art = (function () {
 
 /* AI-generated photos (Higgsfield) of the fictional Lull serum. No real
    person; the hand shot shows no face. Missing files fall back to the SVGs. */
-BTF.art.overrides.polished = "assets/images/hf_20261210_174038_8da955ce-4e92-48f2-b65a-67522ea07aa5.png";
-BTF.art.overrides.casual = "assets/images/hf_20261210_174041_463887e1-8c6f-463c-8578-a523c4e3dcc1.png";
-BTF.art.overrides.hand = "assets/images/hf_20261210_174040_7ff262a9-0eda-4356-99ed-2e084fda6416.png";
+BTF.art.overrides.polished = "assets/images/hf_20261210_174038_8da955ce-4e92-48f2-b65a-67522ea07aa5.jpg";
+BTF.art.overrides.casual = "assets/images/hf_20261210_174041_463887e1-8c6f-463c-8578-a523c4e3dcc1.jpg";
+BTF.art.overrides.hand = "assets/images/hf_20261210_174040_7ff262a9-0eda-4356-99ed-2e084fda6416.jpg";
