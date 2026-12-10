@@ -122,7 +122,6 @@ BTF.art = (function () {
       <span class="case-art__num" aria-hidden="true">${e(post.number)}</span>
       <p class="case-art__title" aria-hidden="true">${e(post.title)}</p>
       <ul class="case-art__kw" aria-hidden="true">${kw}</ul>
-      <span class="case-art__note" aria-hidden="true">Case notes · not a real post</span>
     </div>`;
   }
 

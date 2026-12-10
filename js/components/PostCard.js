@@ -114,7 +114,7 @@ BTF.posts = {
 
 /* Likes and saves: kept in memory for this visit only (not stored). */
 BTF.reactions = BTF.reactions || { liked: new Set(), saved: new Set() };
-const BIG_HEART = '<svg viewBox="0 0 24 24" width="96" height="96" focusable="false"><path d="M12 20.3 4.4 12.8a4.7 4.7 0 0 1 6.7-6.6l.9.9.9-.9a4.7 4.7 0 0 1 6.7 6.6z" fill="#fff"/></svg>';
+const BIG_HEART = '<svg viewBox="0 0 24 24" width="96" height="96" focusable="false"><path d="M12 20.3 4.4 12.8a4.7 4.7 0 0 1 6.7-6.6l.9.9.9-.9a4.7 4.7 0 0 1 6.7 6.6z" fill="#ff3040"/></svg>';
 
 BTF.components.PostCard = function (vm, opts = {}) {
   const { esc, topicChip, ext } = BTF.util;
