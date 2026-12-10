@@ -72,7 +72,7 @@ BTF.data.analyses = [
     interviewNotes: {
       q7: "Her three conditions: the product fits her content, she recommended it before being paid, and she can mention what could be better.",
       q11: "She is learning to make ads feel more natural, and she also raised the problem of hiding sponsorship. We keep these two ideas separate.",
-      q5: "Through the MCN she sometimes cannot talk to the brand directly — the relationship is managed for her."
+      q5: "When the MCN is in the middle, she cannot talk to the brand directly — the relationship is managed for her."
     },
     courseConnectionIds: ["cc-production-ukeles", "cc-authenticity-schulman"],
     sourceIds: ["duffy-2016", "audrezet-2020", "banet-weiser-2012", "roth-cohen-2025"],
@@ -100,7 +100,7 @@ BTF.data.analyses = [
     observedDetails: [
       "Lynn gets more responses through DMs than public comments. (Q9)",
       "When followers said they liked videos where she shares her opinions, she made more of them. (Q9)",
-      "She observed that less-edited videos were watched more by people who found her through their feed, and she changed her editing style. (Q10)"
+      "She observed that less-edited videos were watched more by people who found her on their For You page without following her, and she changed her editing style. (Q10)"
     ],
     interpretation: [
       "Much of the audience’s influence is private. DMs shaped Lynn’s topics before anything was posted.",
@@ -109,7 +109,7 @@ BTF.data.analyses = [
     interviewSegmentIds: ["q9", "q10", "q6", "q12"],
     interviewNotes: {
       q6: "She and people around her look for advice on YouTube or Instagram before buying cosmetics, and too many ads for one product can turn people off. This is her observation, not a survey.",
-      q12: "She stressed short videos and creators in how people decide what to buy, and mentioned fatigue with too many PR packages."
+      q12: "She stressed short videos and creators in how people decide what to buy. She also said some people are put off when a brand sends PR packages to too many influencers."
     },
     courseConnectionIds: ["cc-audience-alftberg"],
     sourceIds: ["abidin-2016", "cotter-2019", "marwick-boyd-2011", "lou-2022", "gross-2022"],
@@ -155,7 +155,7 @@ BTF.data.demoAnalysis = {
         "The product sits inside an everyday scene. It looks less like an ad — but the mug, the light and the cap on the counter were all choices.",
       interviewId: "q10",
       research:
-        "In our interview, Lynn Kim said she observed that her less-edited videos were watched more by people who found her through the feed, and she adjusted her editing. That is her observation, not a rule of the algorithm.",
+        "In our interview, Lynn Kim said she observed that her less-edited videos were watched more by people who found her on their For You page, and she adjusted her editing. That is her observation, not a rule of the algorithm.",
       sourceIds: ["cotter-2019", "duffy-hund-2019"],
       topics: ["visibility", "authenticity"]
     }

@@ -9,12 +9,18 @@ site is supported, and how cases were chosen.
 | --- | --- | --- | --- |
 | A | Group research + annotated bibliography (Slides) | Open with link | **Yes** — full text export |
 | B | Final project plan (Slides) | Open with link | **Yes** — full text export |
-| C | Interview questions + timestamped notes (Docs) | **Restricted** (sign-in required) | **No** |
+| C | Interview questions + timestamped notes (Docs) | **Restricted** (sign-in required) | **Yes, 2026-12-10** — read-only, via Roy's signed-in browser |
 | D | Roy — Post-interview reflection (Docs) | Open with link | **Yes** — full text export |
 | E | Roy — Design Dictionary: Visibility (Docs) | **Restricted** | **No** |
 | F | Class activities + end-of-term reflection (Slides, class-wide) | **Restricted** | **No** |
 
-Because C was not readable, all interview content on the site comes from the **summary the
+**Update 2026-12-10:** C was read. It has the 12 questions and an "Interview Script" with
+timestamps; Jessica asks the questions and the speaker is labelled "Haelynn" (= Lynn Kim).
+Timestamps on the site all match. Q5, Q8, Q10 and Q12 summaries were corrected to match C
+(see CONTENT_GAPS). Items C itself marks with [?]: upload frequency (Q1), the skincare brand
+name (Q3), and part of the student concept (Q4) — none of these is stated as fact on the site.
+
+Before that, all interview content on the site came from the **summary the
 user provided in the build brief** (Q1–Q12, timestamps, limits). It was cross-checked against D
 (Roy's reflection) and B (plan slides), which describe the same findings (Q2, Q3, Q4, Q7, Q9,
 Q10). No wording from C has been quoted. Google files were only read; nothing was edited and no
